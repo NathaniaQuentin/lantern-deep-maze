@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deep — a maze of five depths</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #07090f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #stage { position: relative; width: min(100vw, calc(100vh * 1280 / 480)); aspect-ratio: 1280 / 480; }
+  canvas { width: 100%; height: 100%; display: block; background: #0b0e16; cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="480"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
